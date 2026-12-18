@@ -1,5 +1,5 @@
 #  About Me:
-📚Student<br>
+📚 Student at Elvebakken Upper Secondary School<br>
 
 
 ## 🌐 Socials:
